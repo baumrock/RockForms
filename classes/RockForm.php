@@ -248,7 +248,8 @@ class RockForm extends Form
     $arr = [];
     $texttools = $this->wire()->sanitizer->getTextTools();
     foreach ($this->getComponentTree() as $c) {
-      $arr[$c->getName()] = $texttools->markupToText((string)$c->caption);
+      if (!method_exists($c, 'getCaption')) continue;
+      $arr[$c->getName()] = $texttools->markupToText((string) $c->getCaption());
     }
     return $arr;
   }
