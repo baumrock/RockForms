@@ -1,3 +1,10 @@
+## [4.0.3](https://github.com/baumrock/RockForms/compare/v4.0.2...v4.0.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* read form captions via getCaption() ([a6a20df](https://github.com/baumrock/RockForms/commit/a6a20df3637826717fe30e209bda2991024294fa))
+
 ## [4.0.2](https://github.com/baumrock/RockForms/compare/v4.0.1...v4.0.2) (2026-11-28)
 
 
@@ -36,11 +43,4 @@
 * add global debug flag ([56e79bd](https://github.com/baumrock/RockForms/commit/56e79bd1e1c0d65b20e84f3d6b724f9115560c63))
 * add RockForms:loading and loaded events to listen to ([8e6eb7f](https://github.com/baumrock/RockForms/commit/8e6eb7fc33372175c53c43bd9dd199216a4eb1fc))
 * wrap live validation in settimeout to avoid loading order issues ([20abf8f](https://github.com/baumrock/RockForms/commit/20abf8f58f84da5a51c4fa76c96972b7a203b5f8))
-
-## [3.1.1](https://github.com/baumrock/RockForms/compare/v3.1.0...v3.1.1) (2025-07-13)
-
-
-### Bug Fixes
-
-* ajax post losing querystring if present ([095e6be](https://github.com/baumrock/RockForms/commit/095e6bebdfefa36859a2ddababc17c8ca2a728aa))
 
